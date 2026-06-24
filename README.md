@@ -6,7 +6,7 @@
 source /opt/ros/jazzy/setup.bash
 source ~/ros2_ws/install/setup.bash
 
-각가 터미널 1 / 2 / 3/ 4
+각각 터미널 1 / 2 / 3/ 4
 ros2 run motor_node motor_node
 
 ros2 run aruco_publisher aruco_node --ros-args -p show_window:=true
